@@ -1,0 +1,38 @@
+[
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "HousingData",
+        "kind": 6,
+        "importPath": "index",
+        "description": "index",
+        "peekOfCode": "class HousingData:\n    def __init__(self, file_path):\n       self.data = pd.read_csv(\"file_path\")\n       self.get_data_info",
+        "detail": "index",
+        "documentation": {}
+    },
+    {
+        "label": "get_data_info",
+        "kind": 2,
+        "importPath": "index",
+        "description": "index",
+        "peekOfCode": "def get_data_info():\n    print(\"This is the data's shape\", data.shape)\n    print(\"THis is the given rows\", data.shape[0])\n    print(\"This is the given number of columns of the dataSet\", len(data.columns))\n    print(\"This is the given number of columns with empty data\", data.isnull().sum())\nget_data_info()\nclass HousingData:\n    def __init__(self, file_path):\n       self.data = pd.read_csv(\"file_path\")\n       self.get_data_info",
+        "detail": "index",
+        "documentation": {}
+    },
+    {
+        "label": "data",
+        "kind": 5,
+        "importPath": "index",
+        "description": "index",
+        "peekOfCode": "data = pd.read_csv('housing.csv')\ndef get_data_info():\n    print(\"This is the data's shape\", data.shape)\n    print(\"THis is the given rows\", data.shape[0])\n    print(\"This is the given number of columns of the dataSet\", len(data.columns))\n    print(\"This is the given number of columns with empty data\", data.isnull().sum())\nget_data_info()\nclass HousingData:\n    def __init__(self, file_path):\n       self.data = pd.read_csv(\"file_path\")",
+        "detail": "index",
+        "documentation": {}
+    }
+]
